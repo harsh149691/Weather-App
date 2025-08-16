@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-Time Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="weather-container">
+    <h1>Real-Time Weather</h1>
+
+    <form class="search-box" id="searchForm">
+      <input type="text" id="cityInput" placeholder="Enter city name" required>
+      <button type="submit">Search</button>
+    </form>
+
+    <div class="current-weather" id="weather">
+      <h2>--°C</h2>
+      <p id="location">Search a city</p>
+    </div>
+
+    <div class="details">
+      <div class="detail-card">
+        <strong id="humidity">--%</strong>
+        <span>Humidity</span>
+      </div>
+      <div class="detail-card">
+        <strong id="wind">-- km/h</strong>
+        <span>Wind</span>
+      </div>
+      <div class="detail-card">
+        <strong id="feelslike">--°C</strong>
+        <span>Feels Like</span>
+      </div>
+      <div class="detail-card">
+        <strong id="precip">-- mm</strong>
+        <span>Precipitation</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
